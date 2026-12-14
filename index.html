@@ -317,11 +317,15 @@
         <div class="accordion-body"><div class="accordion-body-inner">
           <p>Planned, built and launched Meta advertising for a touring live comedy act, from a first prospecting campaign through to a national tour awareness push. The work covered the full chain rather than one slice of it: choosing the campaign objective, structuring the ad sets, building the audiences, allocating budget across them, writing the ad copy in the client's own voice, preparing creative sized for each placement, and adding tracking to every link so the traffic could be attributed once it landed.</p>
           <p>The part that mattered most was the quiet one. Meta switches on a set of automated features by default, and left alone they rewrite your ad for you. On review before launch they were found rephrasing approved copy, generating image variants that misspelled the brand name and recoloured the logo, cropping the poster so the headline was cut off, and queuing the ads to publish in eighteen languages. Every one was turned off, so what went live was exactly what the client signed off on.</p>
-          <p>The review process was handled the same way. Campaign drafts in Meta are only visible to the person who built them, which makes client sign off awkward and is a common reason work sits unseen. Each campaign was instead built in full, every toggle confirmed off at campaign, ad set and ad level, then published so it appeared in the client's own account for review at zero spend. He could open it himself, read every setting and approve or change it before a single dollar moved.</p>
+          <p>The review process was handled the same way. Campaign drafts in Meta are only visible to the person who built them, which makes client sign off awkward and is a common reason work sits unseen. Each campaign was instead built in full, every toggle confirmed off at campaign, ad set and ad level, then published so it appeared in the client's own account for review at zero spend. He could open it himself, read every setting and approve or change it before a single dollar moved. Once live, delivery was monitored against the numbers rather than left to run, and the ad set structure was revised when the split turned out to be limiting it.</p>
           <div class="accordion-meta">
-            <div><div class="label">Responsibilities</div><div class="val">Campaign objective and structure from campaign level down to individual ads; audience strategy across broad prospecting, interest based targeting and warm retargeting built from website, engagement and video view custom audiences; conversion optimisation against a website event, with recent visitors excluded so budget went to reaching new audiences rather than people who had already been; placement exclusions to keep delivery off low intent inventory; budget allocation across ad sets with minimum spend floors so no audience was starved; demographic splits run as separate ad sets for clean reporting; ad copy written to the client's established voice; poster creative prepared per placement for feed, story and reel so nothing important was cropped; UTM tracking parameters applied across all destination links; full pre launch audit of Meta's automated settings and AI features; campaigns published switched off for client review before any spend</div></div>
+            <div><div class="label">Responsibilities</div><div class="val">Campaign objective and structure from campaign level down to individual ads; audience strategy across broad prospecting, interest based targeting and warm retargeting built from website, engagement and video view custom audiences; conversion optimisation against a website event, with recent visitors excluded so budget went to reaching new audiences rather than people who had already been; placement exclusions to keep delivery off low intent inventory; budget allocation across ad sets with minimum spend floors so no audience was starved; demographic splits run as separate ad sets, then consolidated into one combined ad set once the delivery data showed the split was holding performance back; ad copy written to the client's established voice; poster creative prepared per placement for feed, story and reel so nothing important was cropped; UTM tracking parameters applied across all destination links; full pre launch audit of Meta's automated settings and AI features; campaigns published switched off for client review before any spend</div></div>
             <div><div class="label">Tools</div><div class="val">Meta Ads Manager, Meta Business Suite, Audiences, Events Manager, Canva</div></div>
             <div><div class="label">Outcome</div><div class="val">Campaigns delivered ready to run, with a deliberate audience structure, a budget split that gave every audience room to perform, and creative and copy that reached the feed unchanged. Reviewed and approved by the client, then launched</div></div>
+          </div>
+          <div class="cs-shots">
+            <button data-shot="meta-campaign-hd" aria-label="View campaign performance view"><img src="images/thumbs/meta-campaign-hd.jpg" alt="Campaign performance view" loading="lazy"></button>
+            <button data-shot="meta-adsets-hd" aria-label="View ad set structure"><img src="images/thumbs/meta-adsets-hd.jpg" alt="Ad set structure" loading="lazy"></button>
           </div>
         </div></div>
       </div>
@@ -433,6 +437,7 @@
       <button class="on" data-f="all">All</button>
       <button data-f="web">Web &amp; Funnels</button>
       <button data-f="email">Email &amp; Automation</button>
+      <button data-f="ads">Paid Social</button>
       <button data-f="design">Graphic Design</button>
       <button data-f="ops">Operations &amp; Documents</button>
       <button data-f="edit">Editorial &amp; Publication</button>
@@ -528,6 +533,8 @@
     {f:'email',  id:'prep-email-hd',                t:'Email campaign design',         s:'Educational newsletter, sent with Brevo'},
     {f:'email',  id:'bloom-workflow',               t:'Email automation workflow',     s:'GoHighLevel 3 email sequence'},
     {f:'email',  id:'bloom-form-submissions',       t:'Lead capture form submissions', s:'GoHighLevel Forms', hide:true},
+    {f:'ads',    id:'meta-campaign-hd',             t:'Campaign performance',          s:'Meta Ads Manager, client details hidden'},
+    {f:'ads',    id:'meta-adsets-hd',               t:'Ad set structure',              s:'Meta Ads Manager, client details hidden'},
     {f:'design', id:'home-maintenance-guide-cover', t:'Lead magnet guide cover',       s:'Brand details changed for privacy'},
     {f:'design', id:'fence-budget-guide',           t:'Lead magnet guide page',        s:'Fence budget planner'},
     {f:'design', id:'referral-graphic-hd',          t:'Referral program flyer',        s:'Canva'},
@@ -552,7 +559,7 @@
     {f:'edit',   id:'norsunian-news-page',          t:'News page layout',              s:'Layout team, Microsoft Publisher'}
   ];
   const grid = document.getElementById('sample-grid');
-  const CATS = [['web','Web & Funnels'],['email','Email & Automation'],['design','Graphic Design'],['ops','Operations & Documents'],['edit','Editorial & Publication']];
+  const CATS = [['web','Web & Funnels'],['email','Email & Automation'],['ads','Paid Social'],['design','Graphic Design'],['ops','Operations & Documents'],['edit','Editorial & Publication']];
   grid.innerHTML = CATS.map(([key,label])=>{
     const items = SAMPLES.map((x,i)=>({x,i})).filter(o=>o.x.f===key && !o.x.hide);
     return `<div class="cat" data-f="${key}">
